@@ -22,7 +22,7 @@
     "graphql-tag": "^2.12.7",
     "helmet": "^8.2.0",
     "uuid": "^9.0.1",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
